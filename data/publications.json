@@ -12,6 +12,18 @@
     "abstract": "Localic and realizability toposes are two central classes of toposes in categorical logic, both arising through the Hyland-Johnstone-Pitts tripos-to-topos construction. We investigate their shared geometric features by providing an algebraic abstraction of the notions of localic presheaves, sheafification and their connection to supercompactification of a locale via an instance of the Comparison Lemma. This can be applied to a broad class of toposes obtained to the tripos-to-topos constructions, including all those generated from a tripos based on the classical category of ZFC-sets. These results provide a unified geometric framework for understanding localic and realizability toposes."
   },
   {
+    "title": "Between Markov and restriction. Two more monads on categories for relations",
+    "authors": "Cipriano Junior Cioffo, Fabio Gadducci, Davide Trotta",
+    "year": "2026",
+    "venue": "42nd Conference on Mathematical Foundations of Programming Semantics (MFPS XLII)",
+    "pdf": "https://arxiv.org/pdf/2508.20054v3",
+    "bib": "static_assets/bib/Pubb_21.bib",
+    "doi": "https://doi.org/10.46298/entics.18722",
+    "slides": "",
+    "video": "",
+    "abstract": "This paper extends the taxonomy of categories for relations with two classes of gs-monoidal categories defined using the mass and domain of an arrow. It introduces monads that preserve these operations, shows that their Kleisli categories satisfy the corresponding equations, and gives examples from semiring-weighted relations."
+  },
+  {
     "title": "On boolean hyperdoctrines and peircean bicategories",
     "authors": "Filippo Bonchi, Alessandro Di Giorgio, Davide Trotta",
     "year": "2026",
